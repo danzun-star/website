@@ -1,0 +1,370 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LIGHT MODE - Windows 98 Retro Theme */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+  
+  /* Windows 98 Teal/Gray Theme */
+  --background: 180 25% 92%;
+  --foreground: 220 20% 15%;
+  --border: 0 0% 75%;
+  --card: 0 0% 85%;
+  --card-foreground: 220 20% 15%;
+  --card-border: 0 0% 75%;
+  --sidebar: 220 60% 45%;
+  --sidebar-foreground: 0 0% 100%;
+  --sidebar-border: 220 60% 35%;
+  --sidebar-primary: 280 85% 55%;
+  --sidebar-primary-foreground: 280 10% 98%;
+  --sidebar-accent: 220 60% 55%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-ring: 280 85% 55%;
+  --popover: 0 0% 90%;
+  --popover-foreground: 220 20% 15%;
+  --popover-border: 0 0% 70%;
+  
+  /* Vibrant Retro Colors */
+  --primary: 280 85% 50%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 45 100% 50%;
+  --secondary-foreground: 0 0% 10%;
+  --muted: 0 0% 80%;
+  --muted-foreground: 0 0% 35%;
+  --accent: 180 70% 45%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 85% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --input: 0 0% 70%;
+  --ring: 280 85% 55%;
+  
+  /* Chart colors - Webcore rainbow */
+  --chart-1: 320 85% 55%;
+  --chart-2: 45 100% 50%;
+  --chart-3: 180 70% 45%;
+  --chart-4: 280 85% 50%;
+  --chart-5: 15 85% 55%;
+  
+  /* Retro fonts */
+  --font-sans: "VT323", "IBM Plex Mono", monospace;
+  --font-serif: "VT323", monospace;
+  --font-mono: "IBM Plex Mono", monospace;
+  --font-pixel: "Press Start 2P", cursive;
+  
+  --radius: 0rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 2px 4px -1px hsl(0 0% 0% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 4px 6px -1px hsl(0 0% 0% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 8px 10px -1px hsl(0 0% 0% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  /* Windows 98 3D Border Colors */
+  --win98-light: #ffffff;
+  --win98-dark: #808080;
+  --win98-darker: #404040;
+  --win98-bg: #c0c0c0;
+  --win98-title-bar: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+  
+  /* Webcore Accent Colors */
+  --webcore-pink: #ff69b4;
+  --webcore-cyan: #00ced1;
+  --webcore-yellow: #ffff00;
+  --webcore-lime: #32cd32;
+  --webcore-orange: #ff8c00;
+  --webcore-purple: #9370db;
+
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+  
+  /* Dark Retro Theme */
+  --background: 240 15% 12%;
+  --foreground: 180 25% 90%;
+  --border: 240 10% 25%;
+  --card: 240 15% 18%;
+  --card-foreground: 180 25% 90%;
+  --card-border: 240 10% 28%;
+  --sidebar: 260 50% 25%;
+  --sidebar-foreground: 0 0% 95%;
+  --sidebar-border: 260 50% 20%;
+  --sidebar-primary: 320 85% 60%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 260 50% 35%;
+  --sidebar-accent-foreground: 0 0% 95%;
+  --sidebar-ring: 320 85% 60%;
+  --popover: 240 15% 15%;
+  --popover-foreground: 180 25% 90%;
+  --popover-border: 240 10% 25%;
+  --primary: 320 85% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 45 90% 55%;
+  --secondary-foreground: 0 0% 10%;
+  --muted: 240 10% 25%;
+  --muted-foreground: 180 15% 60%;
+  --accent: 180 65% 40%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 80% 55%;
+  --destructive-foreground: 0 0% 100%;
+  --input: 240 10% 30%;
+  --ring: 320 85% 60%;
+  --chart-1: 320 80% 60%;
+  --chart-2: 45 90% 55%;
+  --chart-3: 180 65% 45%;
+  --chart-4: 280 80% 55%;
+  --chart-5: 15 80% 55%;
+
+  --win98-light: #606060;
+  --win98-dark: #303030;
+  --win98-darker: #202020;
+  --win98-bg: #404040;
+  --win98-title-bar: linear-gradient(90deg, #4a1080 0%, #8030c0 100%);
+
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    image-rendering: pixelated;
+  }
+}
+
+/* Windows 98 Raised Button/Border Effect */
+.win98-raised {
+  border: 2px solid;
+  border-color: var(--win98-light) var(--win98-darker) var(--win98-darker) var(--win98-light);
+  background-color: var(--win98-bg);
+}
+
+/* Windows 98 Inset Effect */
+.win98-inset {
+  border: 2px solid;
+  border-color: var(--win98-darker) var(--win98-light) var(--win98-light) var(--win98-darker);
+  background-color: white;
+}
+
+.dark .win98-inset {
+  background-color: #1a1a2e;
+}
+
+/* Windows 98 Title Bar */
+.win98-title-bar {
+  background: var(--win98-title-bar);
+  color: white;
+  padding: 4px 6px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+}
+
+/* Pixel font for headings */
+.font-pixel {
+  font-family: "Press Start 2P", cursive;
+  letter-spacing: -1px;
+}
+
+/* Webcore gradient backgrounds */
+.webcore-gradient {
+  background: linear-gradient(135deg, #ff69b4 0%, #00ced1 50%, #ffff00 100%);
+}
+
+.webcore-gradient-pink {
+  background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+}
+
+.webcore-gradient-cyber {
+  background: linear-gradient(135deg, #00ced1 0%, #9370db 100%);
+}
+
+/* Scanline overlay effect */
+.scanlines::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.03),
+    rgba(0, 0, 0, 0.03) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+}
+
+/* Tiled desktop background */
+.desktop-bg {
+  background-color: #008080;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 0%, transparent 40%),
+    radial-gradient(circle at 75% 75%, rgba(0,0,0,0.1) 0%, transparent 40%);
+}
+
+.dark .desktop-bg {
+  background-color: #1a1a2e;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(155,89,182,0.15) 0%, transparent 40%),
+    radial-gradient(circle at 75% 75%, rgba(0,206,209,0.1) 0%, transparent 40%);
+}
+
+/* Retro button press effect */
+.win98-btn:active {
+  border-color: var(--win98-darker) var(--win98-light) var(--win98-light) var(--win98-darker);
+  padding-left: 1px;
+  padding-top: 1px;
+}
+
+/* Rainbow text animation */
+@keyframes rainbow {
+  0% { color: #ff69b4; }
+  20% { color: #ffff00; }
+  40% { color: #32cd32; }
+  60% { color: #00ced1; }
+  80% { color: #9370db; }
+  100% { color: #ff69b4; }
+}
+
+.rainbow-text {
+  animation: rainbow 3s ease infinite;
+}
+
+/* Blinking cursor */
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Marquee scroll text */
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.marquee {
+  animation: marquee 15s linear infinite;
+}
+
+@layer utilities {
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  .no-default-hover-elevate {}
+  .no-default-active-elevate {}
+
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: -1;
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: 999;
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+}
